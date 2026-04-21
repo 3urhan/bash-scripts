@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 
 # ====================================================
@@ -37,4 +36,4 @@ nikto -h "$url" -output "nikto_results_${clean_name}.txt"
 echo ""
 echo "[+] Scan complete!"
 echo "[+] The results have been saved to: nikto_results_${clean_name}.txt"
-```
+

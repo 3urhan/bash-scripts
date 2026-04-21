@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 
 # ====================================================
@@ -36,7 +35,6 @@ nmap -sV --script vuln "$target" -oN "nmap_vuln_results_${target}.txt"
 echo ""
 echo "[+] Scan complete!"
 echo "[+] The results have been saved to: nmap_vuln_results_${target}.txt"
-```
 
 
 #how to run:
